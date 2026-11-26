@@ -1,21 +1,81 @@
-# 💫 About Me:
-# Hey, I'm Muhammad Yasir Laghari 👋<br><br>**AI Automation Architect • Full-Stack Web Engineer • Founder at [WhyAgentic](https://whyagentic.com)**<br><br>I build autonomous AI workflows, multi-agent business systems, and high-converting web platforms for founders and teams across the US, UK, and Pakistan. My focus is simple: replace manual operational bottlenecks with clean code, deterministic automation, and production-ready AI agents.<br><br>---<br><br>### ⚡ What I’m Building & Shipping<br><br>- **🤖 Multi-Agent Operations & Orchestration:** Architecting custom AI pipelines using **Claude Code**, **Hermes Agent**, **MCP Servers**, **OpenRouter**, and **n8n**—complete with Human-in-the-Loop approvals, RAG knowledge bases, and automated reporting.<br>- **🌐 High-Velocity Web Engineering:** Shipping dark-mode, conversion-focused web applications and agency platforms with **Next.js**, **React**, **TypeScript**, **Tailwind CSS**, **Supabase**, and **WordPress/Elementor**.<br>- **🛠️ Personal AI & Utility Tools:** Building tools that solve my own daily friction—including **Aria-OS** (OAuth-protected personal MCP assistant) and **Clipboard Master** (macOS menu-bar utility).<br><br>---<br><br>### 🧰 Core Stack<br><br>**AI & Orchestration**<br>`Claude Code` · `Hermes Agent` · `MCP` · `n8n` · `Make` · `OpenRouter` · `NVIDIA NIMs` · `RAG` · `GoHighLevel`<br><br>**Web & Backend**<br>`Next.js` · `React` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `Supabase` · `Firebase` · `Docker` · `PHP` · `WordPress`<br><br>**Mobile & Desktop**<br>`Flutter` · `Kotlin (Room)` · `Electron`<br><br>---<br><br>### 📍 Snapshot<br><br>- 🔭 **Currently scaling:** [WhyAgentic](https://whyagentic.com) — 14-day engineering & automation sprints for businesses.<br>- 🏠 **Based in:** Karachi, Pakistan (working globally with US & UK clients).<br>- 🎯 **Obsessed with:** Obsidian-dark UI systems, zero-bloat automations, and shipping fast.<br><br>---<br><br>### 🤝 Connect With Me<br><br>- 🌐 **Agency:** [whyagentic.com](https://whyagentic.com)<br>- 💼 **LinkedIn:** [linkedin.com/in/muhammad-yasir-laghari](https://www.linkedin.com/in/muhammad-yasir-laghari/)<br>- 📧 **Email:** [yasirlaghariofficial@gmail.com](mailto:yasirlaghariofficial@gmail.com)
+<div align="center">
 
+# Muhammad Yasir Laghari
+### **AI Automation Architect • UI/UX & Brand Designer • Founder at [WhyAgentic](https://whyagentic.com)**
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/laghari.yasir) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ali_yasirr/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-yasir-910b9940b) 
+*Architecting autonomous multi-agent systems, obsidian-dark digital interfaces, and high-converting web platforms for founders across the US, UK, and Pakistan.*
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Joomla](https://img.shields.io/badge/joomla-%235091CD.svg?style=for-the-badge&logo=joomla&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Homebridge](https://img.shields.io/badge/homebridge-%23491F59.svg?style=for-the-badge&logo=homebridge&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=aliyasirr1&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=aliyasirr1&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=aliyasirr1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Website](https://img.shields.io/badge/WhyAgentic-050505?style=for-the-badge&logo=safari&logoColor=D4AF37)](https://whyagentic.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/muhammad-yasir-laghari/)
+[![Instagram](https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=D4AF37)](https://www.instagram.com/ali_yasirr/)
+[![Facebook](https://img.shields.io/badge/Facebook-050505?style=for-the-badge&logo=facebook&logoColor=D4AF37)](https://www.facebook.com/laghari.yasir)
+[![Email](https://img.shields.io/badge/Email_Me-D4AF37?style=for-the-badge&logo=gmail&logoColor=050505)](mailto:yasirlaghariofficial@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=aliyasirr1&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### ⚡ What I Architect & Design
+
+- **🤖 Multi-Agent AI Systems:** Designing deterministic AI pipelines using **Claude Code**, **Hermes Agent**, **MCP Servers**, **OpenRouter**, and **n8n**—engineered with Human-in-the-Loop approvals, RAG memory, and automated reporting.
+- **🎨 Aesthetic UI/UX & Web Engineering:** Crafting luxury dark-mode design systems, glassmorphism interfaces, and conversion-focused platforms with **Next.js**, **React**, **TypeScript**, **Tailwind CSS**, **Framer**, and **WordPress/Elementor**.
+- **🛠️ Personal AI & Utility Products:** Building frictionless tools from scratch—including **Aria-OS** (OAuth-protected personal MCP assistant) and **Clipboard Master** (macOS menu-bar utility).
+
+---
+
+### 🧰 Curated Stack
+
+#### 🧠 AI, Agents & Automation
+![Claude](https://img.shields.io/badge/Claude_Code-050505?style=for-the-badge&logo=anthropic&logoColor=D4AF37)
+![OpenRouter](https://img.shields.io/badge/OpenRouter_&_NIMs-050505?style=for-the-badge&logo=nvidia&logoColor=D4AF37)
+![n8n](https://img.shields.io/badge/n8n-050505?style=for-the-badge&logo=n8n&logoColor=D4AF37)
+![Make](https://img.shields.io/badge/Make-050505?style=for-the-badge&logo=make&logoColor=D4AF37)
+![Python](https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=D4AF37)
+![Docker](https://img.shields.io/badge/Docker-050505?style=for-the-badge&logo=docker&logoColor=D4AF37)
+
+#### 🎨 Design, Frontend & Visuals
+![Next.js](https://img.shields.io/badge/Next.js-050505?style=for-the-badge&logo=nextdotjs&logoColor=D4AF37)
+![React](https://img.shields.io/badge/React-050505?style=for-the-badge&logo=react&logoColor=D4AF37)
+![TypeScript](https://img.shields.io/badge/TypeScript-050505?style=for-the-badge&logo=typescript&logoColor=D4AF37)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-050505?style=for-the-badge&logo=tailwindcss&logoColor=D4AF37)
+![Framer](https://img.shields.io/badge/Framer-050505?style=for-the-badge&logo=framer&logoColor=D4AF37)
+![WordPress](https://img.shields.io/badge/WordPress_&_Elementor-050505?style=for-the-badge&logo=wordpress&logoColor=D4AF37)
+![Photoshop](https://img.shields.io/badge/Photoshop-050505?style=for-the-badge&logo=adobephotoshop&logoColor=D4AF37)
+![Illustrator](https://img.shields.io/badge/Illustrator-050505?style=for-the-badge&logo=adobeillustrator&logoColor=D4AF37)
+
+#### ⚙️ Backend, Cloud & Mobile
+![Supabase](https://img.shields.io/badge/Supabase-050505?style=for-the-badge&logo=supabase&logoColor=D4AF37)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-050505?style=for-the-badge&logo=postgresql&logoColor=D4AF37)
+![Firebase](https://img.shields.io/badge/Firebase-050505?style=for-the-badge&logo=firebase&logoColor=D4AF37)
+![Node.js](https://img.shields.io/badge/Node.js-050505?style=for-the-badge&logo=nodedotjs&logoColor=D4AF37)
+![Vercel](https://img.shields.io/badge/Vercel-050505?style=for-the-badge&logo=vercel&logoColor=D4AF37)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-050505?style=for-the-badge&logo=cloudflare&logoColor=D4AF37)
+![Flutter](https://img.shields.io/badge/Flutter-050505?style=for-the-badge&logo=flutter&logoColor=D4AF37)
+![Kotlin](https://img.shields.io/badge/Kotlin-050505?style=for-the-badge&logo=kotlin&logoColor=D4AF37)
+
+---
+
+### 📍 Snapshot
+
+- 🔭 **Scaling:** [WhyAgentic](https://whyagentic.com) — 14-day AI engineering & web design sprints for businesses.
+- 🎨 **Design Philosophy:** Obsidian dark palettes, editorial typography, glassmorphism, and zero-bloat UX.
+- 🌍 **Location:** Karachi, Pakistan — collaborating globally with US & UK teams.
+
+---
+
+### 📊 GitHub Telemetry
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.shion.dev/api?username=aliyasirr1&show_icons=true&bg_color=050505&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&border_color=222222" />
+  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aliyasirr1&layout=compact&bg_color=050505&title_color=D4AF37&text_color=E5E5E5&border_color=222222" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=aliyasirr1&background=050505&stroke=222222&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=aliyasirr1&label=PROFILE+VIEWS&color=D4AF37&style=for-the-badge" alt="Profile Views" />
+</div>
