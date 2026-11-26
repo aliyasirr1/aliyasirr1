@@ -1,9 +1,8 @@
 <div align="center">
 
-# Muhammad Yasir Laghari
-### **AI Automation Architect • UI/UX & Brand Designer • Founder at [WhyAgentic](https://whyagentic.com)**
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=32&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=750&height=65&lines=MUHAMMAD+YASIR+LAGHARI;AI+AUTOMATION+ARCHITECT;UI%2FUX+%26+BRAND+DESIGNER;FOUNDER+AT+WHYAGENTIC" alt="Typing SVG" />
 
-*Architecting autonomous multi-agent systems, obsidian-dark digital interfaces, and high-converting web platforms for founders across the US, UK, and Pakistan.*
+**Building autonomous multi-agent systems, obsidian-dark digital interfaces, and high-converting web platforms for founders across the US, UK, and Pakistan.**
 
 <br/>
 
@@ -11,23 +10,46 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-050505?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/muhammad-yasir-laghari/)
 [![Instagram](https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=D4AF37)](https://www.instagram.com/ali_yasirr/)
 [![Facebook](https://img.shields.io/badge/Facebook-050505?style=for-the-badge&logo=facebook&logoColor=D4AF37)](https://www.facebook.com/laghari.yasir)
-[![Email](https://img.shields.io/badge/Email_Me-D4AF37?style=for-the-badge&logo=gmail&logoColor=050505)](mailto:yasirlaghariofficial@gmail.com)
+[![Email](https://img.shields.io/badge/Book_a_Sprint-D4AF37?style=for-the-badge&logo=gmail&logoColor=050505)](mailto:yasirlaghariofficial@gmail.com)
 
 </div>
 
 ---
 
-### ⚡ What I Architect & Design
+### 🏛️ Flagship Architecture & Design Systems
 
-- **🤖 Multi-Agent AI Systems:** Designing deterministic AI pipelines using **Claude Code**, **Hermes Agent**, **MCP Servers**, **OpenRouter**, and **n8n**—engineered with Human-in-the-Loop approvals, RAG memory, and automated reporting.
-- **🎨 Aesthetic UI/UX & Web Engineering:** Crafting luxury dark-mode design systems, glassmorphism interfaces, and conversion-focused platforms with **Next.js**, **React**, **TypeScript**, **Tailwind CSS**, **Framer**, and **WordPress/Elementor**.
-- **🛠️ Personal AI & Utility Products:** Building frictionless tools from scratch—including **Aria-OS** (OAuth-protected personal MCP assistant) and **Clipboard Master** (macOS menu-bar utility).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ <a href="https://whyagentic.com">WhyAgentic</a> — Agency & Sprint Studio</h4>
+      <p>Full-stack web engineering & business automation studio delivering 14-day production sprints for US & UK founders. Built with an Obsidian Dark design system, custom OG visuals, and LLM-ready architecture (<code>llms.txt</code>).</p>
+      <code>Next.js</code> · <code>AI Agents</code> · <code>Obsidian UI</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 Aria-OS — Personal MCP Command Center</h4>
+      <p>OAuth-protected Model Context Protocol (MCP) server and personal AI assistant orchestrating daily workflows, WhatsApp pipelines, and real-time context retrieval.</p>
+      <code>MCP</code> · <code>Supabase</code> · <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 Multi-Agent Commerce & Ops Engine</h4>
+      <p>Autonomous multi-agent pipeline running on Docker & Hermes Agent with Shopify single-source-of-truth telemetry and Human-in-the-Loop marketing approvals.</p>
+      <code>Hermes Agent</code> · <code>Docker</code> · <code>n8n</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🖥️ Clipboard Master — macOS Menu-Bar Utility</h4>
+      <p>Lightweight, native-feel desktop utility engineered for rapid developer and designer workflows on macOS.</p>
+      <code>Electron</code> · <code>JavaScript</code> · <code>macOS</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 🧰 Curated Stack
 
-#### 🧠 AI, Agents & Automation
+#### 🧠 AI, Agents & Orchestration
 ![Claude](https://img.shields.io/badge/Claude_Code-050505?style=for-the-badge&logo=anthropic&logoColor=D4AF37)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter_&_NIMs-050505?style=for-the-badge&logo=nvidia&logoColor=D4AF37)
 ![n8n](https://img.shields.io/badge/n8n-050505?style=for-the-badge&logo=n8n&logoColor=D4AF37)
@@ -57,25 +79,16 @@
 
 ---
 
-### 📍 Snapshot
-
-- 🔭 **Scaling:** [WhyAgentic](https://whyagentic.com) — 14-day AI engineering & web design sprints for businesses.
-- 🎨 **Design Philosophy:** Obsidian dark palettes, editorial typography, glassmorphism, and zero-bloat UX.
-- 🌍 **Location:** Karachi, Pakistan — collaborating globally with US & UK teams.
-
----
-
-### 📊 GitHub Telemetry
+### 📈 Contribution Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.shion.dev/api?username=aliyasirr1&show_icons=true&bg_color=050505&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&border_color=222222" />
-  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aliyasirr1&layout=compact&bg_color=050505&title_color=D4AF37&text_color=E5E5E5&border_color=222222" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aliyasirr1&bg_color=050505&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&area_color=D4AF37&hide_border=true&custom_title=Engineering%20%26%20Architecture%20Pulse" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=aliyasirr1&background=050505&stroke=222222&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=aliyasirr1&background=050505&stroke=1A1A1A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888&card_width=850" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=aliyasirr1&label=PROFILE+VIEWS&color=D4AF37&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=aliyasirr1&label=PROFILE+VIEWS&color=050505&style=for-the-badge" alt="Profile Views" />
 </div>
